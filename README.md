@@ -2,6 +2,11 @@
 
 HTTP server that serves current weather forecasts using the National Weather Service API.
 
+# Approach:
+The specs say that this assessment should take one hour, so I didn't want to over-engineer this solution.
+It's an iterative work in progress that provides the foundation for further improvements.
+This approach mimics real life as we often need to deliver MVP's to satisfy the immediate business needs.
+
 ## API
 
 ### Get Forecast

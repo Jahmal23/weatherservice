@@ -65,7 +65,8 @@ func (nw *NationalWeather) GetForecast(ctx context.Context, lat string, lon stri
 		return forecast, err
 	}
 
-	//todo - assuming that first period is most relevant forecast
+	//todo - assuming that first period is the most relevant forecast
+	//todo - add logic to determine the best 'today's' forecast
 	period := details.Properties.Periods[0]
 
 	return models.Forecast{
