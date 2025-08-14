@@ -1,6 +1,6 @@
 package models
 
 type Forecast struct {
-	ShortDescription string `json:"shortDescription"`
+	ShortForecast    string `json:"shortForecast"`
 	Characterization string `json:"characterization"` //todo - make this an explicit enum
 }

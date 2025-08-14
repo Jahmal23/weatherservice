@@ -11,7 +11,7 @@ type MockWeatherIntegrator struct{}
 
 func (m *MockWeatherIntegrator) GetForecast(ctx context.Context, lat string, lon string) (models.Forecast, error) {
 	return models.Forecast{
-		ShortDescription: "Partly Cloudy",
+		ShortForecast:    "Partly Cloudy",
 		Characterization: "moderate",
 	}, nil
 }

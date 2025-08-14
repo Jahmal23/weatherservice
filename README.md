@@ -7,6 +7,8 @@ The specs say that this assessment should take one hour, so I didn't want to ove
 It's an iterative work in progress that provides the foundation for further improvements.
 This approach mimics real life as we often need to deliver MVP's to satisfy the immediate business needs.
 
+Improvements have been marked throughout the code as //todo -
+
 ## API
 
 ### Get Forecast
@@ -21,7 +23,7 @@ GET /forecast/{lat}/{lon}
 **Response:**
 ```json
 {
-  "shortDescription": "Partly Cloudy",
+  "shortForecast": "Partly Cloudy",
   "characterization": "hot"
 }
 ```

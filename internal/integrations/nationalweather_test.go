@@ -7,7 +7,8 @@ import (
 )
 
 func TestNationalWeatherService(t *testing.T) {
-	//todo - we could use a stunt double mock server here
+	//todo - skip these tests since they rely on an internet connection
+	//todo - we could use a mock server here removing the dependency on the weather api service
 	// instead of depending on the actual weather service
 	nw := &NationalWeather{}
 	t.Run("should get points", func(t *testing.T) {
@@ -42,7 +43,7 @@ func TestNationalWeatherService(t *testing.T) {
 		result, err := nw.GetForecast(context.Background(), "32.780544", "-96.806458")
 		assert.NoError(t, err)
 		assert.NotEmpty(t, result)
-		assert.NotEmpty(t, result.ShortDescription)
+		assert.NotEmpty(t, result.ShortForecast)
 		assert.NotEmpty(t, result.Characterization)
 	})
 

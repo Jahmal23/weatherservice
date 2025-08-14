@@ -32,7 +32,7 @@ func TestWebForecastHandler(t *testing.T) {
 		var forecast models.Forecast
 		err := json.Unmarshal(w.Body.Bytes(), &forecast)
 		assert.NoError(t, err)
-		assert.Equal(t, "Partly Cloudy", forecast.ShortDescription)
+		assert.Equal(t, "Partly Cloudy", forecast.ShortForecast)
 		assert.Equal(t, "moderate", forecast.Characterization)
 
 	})
