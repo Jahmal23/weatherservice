@@ -70,7 +70,7 @@ func (nw *NationalWeather) GetForecast(ctx context.Context, lat string, lon stri
 
 	return models.Forecast{
 		ShortDescription: period.ShortForecast,
-		Characterization: nw.getCharacterizationForTemperature(period.Number),
+		Characterization: nw.getCharacterizationForTemperature(period.Temperature),
 	}, err
 }
 

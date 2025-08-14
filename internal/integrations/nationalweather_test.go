@@ -7,9 +7,6 @@ import (
 )
 
 func TestNationalWeatherService(t *testing.T) {
-	//remove this line to run locally
-	t.Skip("todo - skip these tests since they rely on an internet connection.")
-
 	//todo - we could use a stunt double mock server here
 	// instead of depending on the actual weather service
 	nw := &NationalWeather{}
@@ -52,6 +49,7 @@ func TestNationalWeatherService(t *testing.T) {
 	t.Run("should get characterizations", func(t *testing.T) {
 		assert.Equal(t, "hot", nw.getCharacterizationForTemperature(81))
 		assert.Equal(t, "moderate", nw.getCharacterizationForTemperature(80))
+		assert.Equal(t, "moderate", nw.getCharacterizationForTemperature(77))
 		assert.Equal(t, "cold", nw.getCharacterizationForTemperature(33))
 	})
 }
